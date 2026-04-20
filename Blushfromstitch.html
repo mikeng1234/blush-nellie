@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html class="light dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>THE CURATOR | Host Nellie Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;1,300&amp;family=Manrope:wght@300;400;500;700&amp;family=Space+Grotesk:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "inverse-primary": "#904c3a",
+                        tertiary: "#8ddcff",
+                        "surface-dim": "#1b0a03",
+                        "on-tertiary-container": "#004458",
+                        "secondary-fixed": "#dcf1ff",
+                        "on-primary-container": "#602718",
+                        "on-secondary": "#30434e",
+                        background: "#1b0a03",
+                        "tertiary-fixed-dim": "#4ec3ee",
+                        "inverse-on-surface": "#6a4f44",
+                        error: "#ff716c",
+                        "on-background": "#ffdfd2",
+                        secondary: "#b5c9d7",
+                        primary: "#ffb8a6",
+                        "on-primary-fixed-variant": "#713323",
+                        surface: "#1b0a03",
+                        "secondary-fixed-dim": "#cee3f0",
+                        "surface-bright": "#462211",
+                        "secondary-dim": "#a7bcc9",
+                        "on-tertiary": "#004e65",
+                        "surface-container-high": "#34180b",
+                        "on-error-container": "#ff9993",
+                        "primary-dim": "#ed9882",
+                        "tertiary-fixed": "#5fd1fd",
+                        "tertiary-dim": "#4ec3ee",
+                        "surface-container-highest": "#3d1d0e",
+                        "secondary-container": "#152832",
+                        "surface-variant": "#3d1d0e",
+                        "surface-tint": "#ffb8a6",
+                        outline: "#986b56",
+                        "on-error": "#490006",
+                        "primary-fixed": "#ffad97",
+                        "tertiary-container": "#5fd1fd",
+                        "primary-fixed-dim": "#f49d87",
+                        "on-secondary-fixed": "#364954",
+                        "error-container": "#8a1a1e",
+                        "surface-container": "#2b1308",
+                        "on-tertiary-fixed": "#002e3d",
+                        "on-secondary-fixed-variant": "#526571",
+                        "on-tertiary-fixed-variant": "#004e64",
+                        "error-dim": "#c94947",
+                        "surface-container-low": "#220e05",
+                        "on-primary-fixed": "#4a1709",
+                        "primary-container": "#fda58f",
+                        "inverse-surface": "#fff8f6",
+                        "on-surface-variant": "#d49f89",
+                        "on-primary": "#6c3020",
+                        "surface-container-lowest": "#000000",
+                        "outline-variant": "#653e2d",
+                        "on-surface": "#ffdfd2",
+                        "on-secondary-container": "#93a7b4"
+                    },
+                    borderRadius: {DEFAULT: "0px", lg: "0px", xl: "0px", full: "0px"},
+                    fontFamily: {
+                        headline: ["Space Grotesk"],
+                        body: ["Manrope"],
+                        label: ["Space Grotesk"],
+                        display: "Space Grotesk",
+                        serif: ["Noto Serif", "serif"]
+                    }
+                }
+            }
+        };
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, h4, .serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<nav aria-label="Global Navigation" class="fixed top-0 w-full z-50 bg-[#faf9f6]/80 dark:bg-[#303330]/80 backdrop-blur-xl flex justify-between items-center px-12 py-6">
+<span class="font-serif text-2xl tracking-[0.2em] text-[#605f5f] dark:text-[#faf9f6]">THE CURATOR</span>
+<div class="hidden md:flex gap-12 items-center">
+<a class="font-serif text-lg tracking-widest text-[#605f5f] dark:text-[#faf9f6]/60 hover:text-[#556449] transition-colors" href="#">Process</a>
+<a class="font-serif text-lg tracking-widest text-[#745c00] border-b border-[#745c00] pb-1 hover:text-[#556449] transition-colors" href="#">Gallery</a>
+<a class="font-serif text-lg tracking-widest text-[#605f5f] dark:text-[#faf9f6]/60 hover:text-[#556449] transition-colors" href="#">Services</a>
+<a class="font-serif text-lg tracking-widest text-[#605f5f] dark:text-[#faf9f6]/60 hover:text-[#556449] transition-colors" href="#">Journal</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 text-sm tracking-[0.2em] uppercase hover:bg-secondary transition-colors">Inquire</button>
+</nav>
+<main>
+<section class="relative min-h-screen flex items-end overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Host Nellie Event" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKost6Gnq2Jb6tJNGBI1nqdbvhLS6CCMhv2TGLxUAXsMXotg96a6nhHU7uG1VWHUY2EHAauxIdVQkbworkgwXsEpF6EEy7DuIZrIQonOTZgy5laxNjNmZr7dqSaLuB2SiQBfgOTjSGHBLc36ITDbXyMrBksA35yVuoFzx3PoPq_YbN51keNwv0TYsILDmGmll9EJOCF3tjwhu7HXlLuLZYmi5p7s7bywu8jJmHN1_siekTQO7CTWmZQ5303K4JRdN4-rhG38f9QrI"/>
+<div class="absolute inset-0 bg-black/40 mix-blend-multiply"></div>
+</div>
+<div class="relative z-10 px-12 pb-24 md:pb-32 w-full max-w-4xl">
+<span class="label-md uppercase tracking-[0.4em] text-primary mb-6 block font-medium">The Atelier of Hosting</span>
+<h1 class="text-7xl md:text-9xl text-white font-light leading-none mb-8 tracking-tighter">Host Nellie</h1>
+<p class="font-body text-white/90 text-xl md:text-2xl max-w-lg font-light leading-relaxed tracking-wide">
+                    Curating silent luxury and intentional gatherings for the modern visionary.
+                </p>
+<div class="mt-12 flex items-center gap-4">
+<span aria-hidden="true" class="material-symbols-outlined text-white text-4xl animate-bounce">expand_more</span>
+<span class="text-white/60 text-xs uppercase tracking-[0.3em]">Scroll to Explore</span>
+</div>
+</div>
+</section>
+<section class="py-48 md:py-64 bg-surface px-12">
+<div class="max-w-4xl mx-auto text-center">
+<span aria-hidden="true" class="material-symbols-outlined text-tertiary text-5xl mb-12" data-weight="fill">format_quote</span>
+<h2 class="text-3xl md:text-5xl italic font-light text-on-surface leading-relaxed serif">
+                    "Nellie doesn't just plan an event; she choreographs an atmosphere where every breath feels like a curated moment of serenity."
+                </h2>
+<div class="mt-12 flex flex-col items-center">
+<div class="h-px w-12 bg-outline-variant/30 mb-6"></div>
+<cite class="not-italic label-md uppercase tracking-[0.2em] text-secondary font-semibold">Julianna Vence, Architectural Digest</cite>
+</div>
+</div>
+</section>
+<section class="bg-surface-container-low py-32 md:py-48 px-12">
+<div class="max-w-5xl mx-auto">
+<div class="mb-32 flex flex-col md:flex-row justify-between items-end gap-8">
+<div class="max-w-xl">
+<h3 class="text-5xl md:text-7xl text-primary font-light serif mb-6">The Craft</h3>
+<p class="text-outline text-lg tracking-wide leading-relaxed">A selection of recent commissions where architecture meets hospitality, captured in silent frames of intention.</p>
+</div>
+<a class="text-tertiary uppercase tracking-widest text-sm border-b border-tertiary pb-1 hover:text-secondary hover:border-secondary transition-all mb-2" href="#">View Archive</a>
+</div>
+<div class="flex flex-col space-y-48">
+<div class="group">
+<div class="overflow-hidden mb-10">
+<img alt="Floral Arrangement" class="w-full grayscale hover:grayscale-0 transition-all duration-1000 object-cover max-h-[819px]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZmLCzA8L05KgNH84kU2E66Na7qakTaopZA6qMcoWvlII8ZLaJVjBovNPRqNHAt5woQZOddzVxoEngVT_5Hkp9-INznkBXvdQ1hpBli6E6agJY5La8GJVtjbwhYjc-2HJamVUOIVcNaf-NuA1WamzSB7cATG0QpFAh_1sTDGG65MmzDkLw13w-3IAsbZLMRh2Z6sGH50WKzD9zbUYlb71Kcyi9WM6VUHA7bElmQ_x0GoBT3Vxrxvq_J5EjbAzYAAJMWWbRiHxtgR8"/>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-start gap-4 px-2">
+<h4 class="text-3xl md:text-4xl serif text-on-surface">The Ikebana Gala</h4>
+<p class="text-sm uppercase tracking-widest text-outline">Private Residence, Kyoto</p>
+</div>
+</div>
+<div class="group md:pl-24">
+<div class="overflow-hidden mb-10">
+<img alt="Evening Atmosphere" class="w-full grayscale hover:grayscale-0 transition-all duration-1000 object-cover max-h-[819px]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMUm4LkGKQQQLY0InGoDn-fnl7O-TJjltdDQWoj-CnsH-KQjK1LRZyV3AG_aOioipLid6RrPc6V7Ay1UyGvY7soQgFyavlMtII-pnbmh1hsKwFsUfVY90U4mp2xMUrwnWKULs_cn3nSnQ-NexHwqPrfWKD2H9HpykV7cmnwbv1gkerNiJk_IOnclu5bLKyqBus6eTCdaHu9JgA7ooiyC43fISHVv6OkHwM1kRio4S0gjvyy8ODcSCQoMkQEDl2beCWeHdeccJHbn4"/>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-start gap-4 px-2">
+<h4 class="text-3xl md:text-4xl serif text-on-surface">Nocturnal Muse</h4>
+<p class="text-sm uppercase tracking-widest text-outline">Boutique Hotel, Provence</p>
+</div>
+</div>
+<div class="group md:pr-24">
+<div class="overflow-hidden mb-10">
+<img alt="Table Setting" class="w-full grayscale hover:grayscale-0 transition-all duration-1000 object-cover max-h-[819px]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtDgl9VJJ9M9hGvAbWn6s6oFoFCZT00EfiMrBaCnrA4x6uiLv4OGIX7yyiW-yRQr2TxhkEAW6EgTnRJAW21kfTurtGYQtUDjYonOhY9oAMNcL2hOAJBPIUomLu_fX6j4EKopY9SCheOonPFiIH1HCejGhMY0tJWLPE5Nma4ofsnXyXrthFyRD1na60PVY_3kO0FU-XWiLAHL2f6T2hJ253-fXVFy0o6NqDNua8ji0LAs2uM7gFaCbUVNNfVIluX7b8Vab4gkl6rjs"/>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-start gap-4 px-2">
+<h4 class="text-3xl md:text-4xl serif text-on-surface">The Minimalist Vow</h4>
+<p class="text-sm uppercase tracking-widest text-outline">Industrial Loft, Tribeca</p>
+</div>
+</div>
+<div class="group">
+<div class="bg-secondary-fixed-dim p-24 md:p-48 mb-10 flex items-center justify-center text-center">
+<span class="text-on-secondary-fixed text-4xl md:text-6xl serif leading-tight max-w-2xl italic">"Space is the breath of design."</span>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-start gap-4 px-2">
+<h4 class="text-3xl md:text-4xl serif text-on-surface">Curated Void</h4>
+<p class="text-sm uppercase tracking-widest text-outline">Art Gallery Exhibition</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 md:py-48 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-12 grid grid-cols-1 lg:grid-cols-2 gap-24 items-start">
+<div class="bg-surface p-12 border border-outline-variant/10 shadow-sm order-2 lg:order-1">
+<form action="#" class="space-y-12">
+<div class="relative">
+<label class="label-md text-xs uppercase tracking-widest text-secondary block mb-4" for="name">The Visionary</label>
+<input class="w-full border-t-0 border-x-0 border-b-[0.5px] border-outline-variant bg-transparent px-0 py-2 focus:ring-0 focus:border-tertiary placeholder:text-outline-variant/50 transition-colors" id="name" name="name" placeholder="Full Name" type="text"/>
+</div>
+<div class="relative">
+<label class="label-md text-xs uppercase tracking-widest text-secondary block mb-4" for="email">Email Address</label>
+<input class="w-full border-t-0 border-x-0 border-b-[0.5px] border-outline-variant bg-transparent px-0 py-2 focus:ring-0 focus:border-tertiary placeholder:text-outline-variant/50 transition-colors" id="email" name="email" placeholder="email@address.com" type="email"/>
+</div>
+<div class="relative">
+<label class="label-md text-xs uppercase tracking-widest text-secondary block mb-4" for="message">The Occasion</label>
+<textarea class="w-full border-t-0 border-x-0 border-b-[0.5px] border-outline-variant bg-transparent px-0 py-2 focus:ring-0 focus:border-tertiary placeholder:text-outline-variant/50 transition-colors" id="message" name="message" placeholder="Tell us about the narrative you wish to create..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 uppercase tracking-[0.3em] text-sm hover:bg-secondary transition-all duration-500" type="submit">Submit Inquiry</button>
+</form>
+</div>
+<div class="order-1 lg:order-2 lg:pt-12">
+<h2 class="text-5xl md:text-7xl text-primary font-light serif mb-8 leading-[1.1]">Commence the Collaboration</h2>
+<p class="text-xl text-outline font-light leading-relaxed mb-16 max-w-md">
+                        Nellie accepts a limited number of commissions annually to ensure absolute dedication to each narrative. 
+                    </p>
+<div class="space-y-10">
+<div class="flex items-center gap-6 group">
+<span aria-hidden="true" class="material-symbols-outlined text-tertiary text-3xl group-hover:scale-110 transition-transform">mail</span>
+<span class="text-lg tracking-widest text-primary border-b border-outline-variant/30 group-hover:border-tertiary transition-colors">atelier@hostnellie.com</span>
+</div>
+<div class="flex items-center gap-6 group">
+<span aria-hidden="true" class="material-symbols-outlined text-tertiary text-3xl group-hover:scale-110 transition-transform">location_on</span>
+<span class="text-lg tracking-widest text-primary border-b border-outline-variant/30 group-hover:border-tertiary transition-colors">Paris | New York | Tokyo</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-[#eeeeea] dark:bg-[#1a1c1a] w-full pt-32 pb-16">
+<div class="max-w-7xl mx-auto px-12 flex flex-col items-center text-center">
+<span class="font-serif text-3xl mb-12 block text-[#605f5f] dark:text-[#faf9f6] tracking-[0.2em]">THE CURATORIAL SUITE</span>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-24 mb-24 text-left w-full max-w-5xl">
+<div class="border-l border-outline-variant/20 pl-8">
+<h5 class="serif text-xl mb-8 text-on-surface">Frequently Asked Questions</h5>
+<ul class="space-y-5 text-sm font-light text-outline tracking-wider">
+<li class="hover:text-primary transition-colors cursor-pointer">The Timeline for Curation</li>
+<li class="hover:text-primary transition-colors cursor-pointer">International Logistics &amp; Travel</li>
+<li class="hover:text-primary transition-colors cursor-pointer">Vendor Selection Philosophy</li>
+<li class="hover:text-primary transition-colors cursor-pointer">Bespoke Culinary Partnerships</li>
+</ul>
+</div>
+<div class="border-l border-outline-variant/20 pl-8">
+<h5 class="serif text-xl mb-8 text-on-surface">Booking Terms</h5>
+<ul class="space-y-5 text-sm font-light text-outline tracking-wider">
+<li class="hover:text-primary transition-colors cursor-pointer">Privacy &amp; NDAs</li>
+<li class="hover:text-primary transition-colors cursor-pointer">Retainer Agreements</li>
+<li class="hover:text-primary transition-colors cursor-pointer">Post-Event Documentation</li>
+<li class="hover:text-primary transition-colors cursor-pointer">Sustainability Standards</li>
+</ul>
+</div>
+</div>
+<div class="flex flex-wrap justify-center gap-16 mb-20">
+<a class="text-xs uppercase tracking-[0.2em] text-[#605f5f]/70 hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="text-xs uppercase tracking-[0.2em] text-[#605f5f]/70 hover:text-primary transition-colors" href="#">Press</a>
+<a class="text-xs uppercase tracking-[0.2em] text-[#605f5f]/70 hover:text-primary transition-colors" href="#">Terms</a>
+<a class="text-xs uppercase tracking-[0.2em] text-[#605f5f]/70 hover:text-primary transition-colors" href="#">Affiliates</a>
+</div>
+<p class="text-xs uppercase tracking-[0.3em] text-[#605f5f] dark:text-[#faf9f6]/40">© 2024 THE CURATORIAL SUITE. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+
+</body></html>
